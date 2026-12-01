@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "1.0.20261129G",
+  "versionCode": 24,
+  "versionName": "1.0.20261201A",
   "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.0/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Full 33-language UI localization, dedicated Android TV & Fire OS backend (androidtvfireos.lionplay.workers.dev), and TV remote keyboard focus fix for license key input."
+  "notes": "Fix D-pad DirectionDown in BrowseScreen, add stable LazyRow keys, and bump versionCode to 24."
 }
