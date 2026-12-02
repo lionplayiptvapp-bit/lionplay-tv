@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "1.0.20261201B",
+  "versionCode": 27,
+  "versionName": "1.0.20261202A",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
   "notes": "Fix D-pad DirectionDown in BrowseScreen, add stable LazyRow keys, and serve APK via Cloudflare Worker."
 }
