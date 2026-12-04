@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "1.0.20261204D",
+  "versionCode": 32,
+  "versionName": "1.0.20261204E",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Fix D-pad focus highlight on Cockpit, Schedule, Catchup, and Logo mode selector pills."
+  "notes": "Fix Live TV preview control bar layout so Pause button fits cleanly and fix D-pad focus order."
 }
