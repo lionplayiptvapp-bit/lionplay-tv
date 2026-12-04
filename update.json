@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "1.0.20261202A",
+  "versionCode": 28,
+  "versionName": "1.0.20261204A",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Fix D-pad DirectionDown in BrowseScreen, add stable LazyRow keys, and serve APK via Cloudflare Worker."
+  "notes": "Ensure category-to-channel-list D-pad focus transition works for all categories in Live TV."
 }
