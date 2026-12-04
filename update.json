@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "1.0.20261204C",
+  "versionCode": 31,
+  "versionName": "1.0.20261204D",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Keep OTA update download alive across screen navigation so progress never gets stuck at 100%."
+  "notes": "Fix D-pad focus highlight on Cockpit, Schedule, Catchup, and Logo mode selector pills."
 }
