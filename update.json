@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "1.0.20261204B",
+  "versionCode": 30,
+  "versionName": "1.0.20261204C",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Set keepScreenOn on PlayerView to prevent Fire TV screensaver during playback."
+  "notes": "Keep OTA update download alive across screen navigation so progress never gets stuck at 100%."
 }
