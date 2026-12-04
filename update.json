@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "1.0.20261204A",
+  "versionCode": 29,
+  "versionName": "1.0.20261204B",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Ensure category-to-channel-list D-pad focus transition works for all categories in Live TV."
+  "notes": "Set keepScreenOn on PlayerView to prevent Fire TV screensaver during playback."
 }
