@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "1.0.20261205A",
+  "versionCode": 34,
+  "versionName": "1.0.20261205B",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Disable 850ms Back-button cooldown after exiting player so remote responds immediately."
+  "notes": "Keep screen awake during initial IDLE/buffering state so Fire TV screensaver never triggers on stream start."
 }
