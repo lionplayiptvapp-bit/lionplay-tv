@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "1.0.20261204E",
+  "versionCode": 33,
+  "versionName": "1.0.20261205A",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Fix Live TV preview control bar layout so Pause button fits cleanly and fix D-pad focus order."
+  "notes": "Disable 850ms Back-button cooldown after exiting player so remote responds immediately."
 }
