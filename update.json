@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "1.0.20261205D",
+  "versionCode": 37,
+  "versionName": "1.0.20261205E",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Show real server expiration date instead of dummy Unlimited text during playlist loading."
+  "notes": "Fix D-pad Down focus transition in Movies and Series poster grids."
 }
