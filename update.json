@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "1.0.20261205C",
+  "versionCode": 36,
+  "versionName": "1.0.20261205D",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Enable touch vertical scrolling in Settings detail pages (About) and localize AboutPage strings."
+  "notes": "Show real server expiration date instead of dummy Unlimited text during playlist loading."
 }
