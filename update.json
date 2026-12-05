@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "1.0.20261205B",
+  "versionCode": 35,
+  "versionName": "1.0.20261205C",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Keep screen awake during initial IDLE/buffering state so Fire TV screensaver never triggers on stream start."
+  "notes": "Enable touch vertical scrolling in Settings detail pages (About) and localize AboutPage strings."
 }
