@@ -1,6 +1,6 @@
 {
-  "versionCode": 47,
-  "versionName": "1.0.20261206J",
+  "versionCode": 48,
+  "versionName": "1.0.20261206K",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Translate AddPlaylistScreen strings to Turkish."
+  "notes": "Translate remaining LionWalletScreen strings to Turkish."
 }
