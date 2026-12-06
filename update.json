@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "1.0.20261206H",
+  "versionCode": 46,
+  "versionName": "1.0.20261206I",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Translate LoadingOverlay Dashboard, Customize, Paused, and Credentials strings to Turkish."
+  "notes": "Translate LionWalletScreen and loading/filter strings to Turkish, and auto-scroll update box into view."
 }
