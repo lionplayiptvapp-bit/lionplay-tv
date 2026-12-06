@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "1.0.20261205E",
+  "versionCode": 38,
+  "versionName": "1.0.20261206A",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Fix D-pad Down focus transition in Movies and Series poster grids."
+  "notes": "Fix TV About crash and restrict APK to Android TV, Fire TV, and tablets."
 }
