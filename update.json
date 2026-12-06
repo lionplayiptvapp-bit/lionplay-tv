@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "1.0.20261206C",
+  "versionCode": 41,
+  "versionName": "1.0.20261206D",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Translate Settings categories, section headers, and footers to Turkish, and show already-Premium message instead of QR."
+  "notes": "Auto-trigger Android APK installer immediately when OTA download finishes."
 }
