@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "1.0.20261206A",
+  "versionCode": 39,
+  "versionName": "1.0.20261206B",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Fix TV About crash and restrict APK to Android TV, Fire TV, and tablets."
+  "notes": "Add local currency pricing fallback and Stripe QR code payment redirect for sideloaded Fire TV / Android TV devices."
 }
