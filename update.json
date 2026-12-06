@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "1.0.20261206D",
+  "versionCode": 42,
+  "versionName": "1.0.20261206E",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Auto-trigger Android APK installer immediately when OTA download finishes."
+  "notes": "Complete Turkish localization across all 15 Settings tabs and playlist loading phases."
 }
