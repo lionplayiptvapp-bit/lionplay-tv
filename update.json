@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "1.0.20261206B",
+  "versionCode": 40,
+  "versionName": "1.0.20261206C",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Add local currency pricing fallback and Stripe QR code payment redirect for sideloaded Fire TV / Android TV devices."
+  "notes": "Translate Settings categories, section headers, and footers to Turkish, and show already-Premium message instead of QR."
 }
