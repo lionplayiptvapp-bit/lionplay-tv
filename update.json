@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "1.0.20261206G",
+  "versionCode": 45,
+  "versionName": "1.0.20261206H",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Update Turkish FreeChannelsPack count to 184 channels."
+  "notes": "Translate LoadingOverlay Dashboard, Customize, Paused, and Credentials strings to Turkish."
 }
