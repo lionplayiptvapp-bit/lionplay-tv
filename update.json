@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "1.0.20261207B",
+  "versionCode": 51,
+  "versionName": "1.0.20261207C",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Reduce focus restore delay on exiting full screen so D-pad works immediately."
+  "notes": "Add Left-to-keyboard focus return from search results in Live TV, Movies, and Series."
 }
