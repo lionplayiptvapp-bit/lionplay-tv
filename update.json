@@ -1,6 +1,6 @@
 {
-  "versionCode": 51,
-  "versionName": "1.0.20261207C",
+  "versionCode": 52,
+  "versionName": "1.0.20261207D",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Add Left-to-keyboard focus return from search results in Live TV, Movies, and Series."
+  "notes": "Fix D-pad focus highlight on TVSearchKeyboardPanel & Live search button, and open server menu with Incognito Mode on click."
 }
