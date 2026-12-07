@@ -1,6 +1,6 @@
 {
-  "versionCode": 49,
-  "versionName": "1.0.20261207A",
+  "versionCode": 50,
+  "versionName": "1.0.20261207B",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Fix TVSearchKeyboardPanel initial focus on Movies and Series search."
+  "notes": "Reduce focus restore delay on exiting full screen so D-pad works immediately."
 }
