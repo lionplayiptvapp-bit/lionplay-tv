@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "1.0.20261207D",
+  "versionCode": 53,
+  "versionName": "1.0.20261207E",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Fix D-pad focus highlight on TVSearchKeyboardPanel & Live search button, and open server menu with Incognito Mode on click."
+  "notes": "Translate LoadingOverlay and PlaylistCustomizeModal strings to Turkish."
 }
