@@ -1,6 +1,6 @@
 {
-  "versionCode": 48,
-  "versionName": "1.0.20261206K",
+  "versionCode": 49,
+  "versionName": "1.0.20261207A",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Translate remaining LionWalletScreen strings to Turkish."
+  "notes": "Fix TVSearchKeyboardPanel initial focus on Movies and Series search."
 }
