@@ -1,6 +1,6 @@
 {
-  "versionCode": 56,
-  "versionName": "1.0.20261208C",
+  "versionCode": 57,
+  "versionName": "1.0.20261208D",
   "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.0/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Complete Turkish localization for Settings tabs (Theme, Connection Health, Home Layout, App Launch, Parental, Profiles, Backup)."
+  "notes": "Fix LanguageCard focus, VOD preview button fit, bottom subtitle placement, separate Audio/Subtitle popovers, and full Turkish localization."
 }
