@@ -1,6 +1,6 @@
 {
-  "versionCode": 60,
-  "versionName": "1.0.20261208G",
+  "versionCode": 61,
+  "versionName": "1.0.20261208H",
   "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.0/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Add remaining long descriptions and Content Management Turkish translations."
+  "notes": "Improve live playback recovery and tablet settings scrolling."
 }
