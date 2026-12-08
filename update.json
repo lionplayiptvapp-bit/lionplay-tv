@@ -1,6 +1,6 @@
 {
-  "versionCode": 54,
-  "versionName": "1.0.20261208A",
+  "versionCode": 55,
+  "versionName": "1.0.20261208B",
   "apk": "https://lionplay-download.lionplay.workers.dev/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Fix TVSearchKeyboardPanel key labels being translated by passing raw=true."
+  "notes": "Auto-scroll update box into view when found and translate Integrations sub-pages to Turkish."
 }
