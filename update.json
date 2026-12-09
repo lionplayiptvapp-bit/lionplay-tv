@@ -1,6 +1,6 @@
 {
-  "versionCode": 61,
-  "versionName": "1.0.20261208H",
+  "versionCode": 62,
+  "versionName": "1.0.20261209A",
   "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.0/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Improve live playback recovery and tablet settings scrolling."
+  "notes": "Use the Android TV interface on tablets; block phones until phone UI is ready."
 }
