@@ -1,6 +1,6 @@
 {
-  "versionCode": 68,
-  "versionName": "1.0.20261210E",
+  "versionCode": 69,
+  "versionName": "1.0.20261210A",
   "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.0/LionPlay-AndroidTV-FireTV.apk",
   "notes": "Open the cached provider snapshot immediately and refresh it silently in the background."
 }
