@@ -1,6 +1,6 @@
 {
-  "versionCode": 63,
-  "versionName": "1.0.20261209B",
+  "versionCode": 64,
+  "versionName": "1.0.20261210A",
   "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.0/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Update Downloader code to 9074746; use the TV interface on tablets and block unsupported phones."
+  "notes": "Open saved providers immediately from local snapshots; keep explicit refresh network-based."
 }
