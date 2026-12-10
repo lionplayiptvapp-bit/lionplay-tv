@@ -1,6 +1,6 @@
 {
-  "versionCode": 66,
-  "versionName": "1.0.20261210C",
+  "versionCode": 67,
+  "versionName": "1.0.20261210D",
   "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.0/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Match Android player control count, order and compact sizing to tvOS."
+  "notes": "Use translucent tvOS-style backgrounds for live and VOD player controls."
 }
