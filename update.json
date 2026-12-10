@@ -1,6 +1,6 @@
 {
-  "versionCode": 64,
-  "versionName": "1.0.20261210A",
+  "versionCode": 65,
+  "versionName": "1.0.20261210B",
   "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.0/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Open saved providers immediately from local snapshots; keep explicit refresh network-based."
+  "notes": "Match Android TV player control sizes to tvOS."
 }
