@@ -1,6 +1,6 @@
 {
-  "versionCode": 71,
-  "versionName": "1.0.20261211G",
+  "versionCode": 72,
+  "versionName": "1.0.20261211H",
   "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.0/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Added Tvheadend network tuner connection for Linux DVB-S2 servers."
+  "notes": "Added TV Tuner setup in Wallet and improved live preview to fullscreen handover."
 }
