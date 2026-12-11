@@ -1,6 +1,6 @@
 {
-  "versionCode": 69,
-  "versionName": "1.0.20261210A",
+  "versionCode": 70,
+  "versionName": "1.0.20261211F",
   "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.0/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Open the cached provider snapshot immediately and refresh it silently in the background."
+  "notes": "Fixed server add navigation and EPG refresh; improved Fire TV remote responsiveness."
 }
