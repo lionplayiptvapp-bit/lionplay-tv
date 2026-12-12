@@ -1,6 +1,6 @@
 {
-  "versionCode": 72,
-  "versionName": "1.0.20261211H",
+  "versionCode": 73,
+  "versionName": "1.0.20261212A",
   "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.0/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Added TV Tuner setup in Wallet and improved live preview to fullscreen handover."
+  "notes": "Fixed Turkish localization in the Wallet server setup and delete confirmation screens."
 }
