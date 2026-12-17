@@ -1,6 +1,6 @@
 {
-  "versionCode": 77,
-  "versionName": "1.0.20261217A",
+  "versionCode": 78,
+  "versionName": "1.0.20261217B",
   "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.0/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Fixed Turkish localization in the Wallet server setup and delete confirmation screens."
+  "notes": "Improved XMLTV EPG matching (display-name aliases, country prefix cleanup, cache invalidation) and added manual Custom User-Agent setting."
 }
