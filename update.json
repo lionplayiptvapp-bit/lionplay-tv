@@ -1,6 +1,6 @@
 {
-  "versionCode": 78,
-  "versionName": "1.0.20261217B",
+  "versionCode": 79,
+  "versionName": "1.0.20261218B",
   "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.0/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Improved XMLTV EPG matching (display-name aliases, country prefix cleanup, cache invalidation) and added manual Custom User-Agent setting."
+  "notes": "Added Clean Channel Names to server add/edit flows and applied normalized channel names across Live TV cards, locked-channel prompts and TV Guide search. Improved XMLTV EPG matching and refresh stability."
 }
