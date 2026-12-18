@@ -1,6 +1,6 @@
 {
-  "versionCode": 80,
-  "versionName": "1.0.20261218C",
+  "versionCode": 81,
+  "versionName": "1.0.20261218D",
   "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.0/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Removed Telegram and Discord support links; email support remains at lionplayiptvapp@gmail.com. Fixed XMLTV EPG key matching for tvg-id variants and reduced Fire TV EPG refresh memory pressure."
+  "notes": "EPG refresh now uses persistent atomic storage, keeps the last good guide on failed or partial refreshes, reduces Fire TV memory pressure, and isolates concurrent refreshes."
 }
