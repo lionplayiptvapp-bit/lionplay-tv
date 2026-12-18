@@ -1,6 +1,6 @@
 {
-  "versionCode": 79,
-  "versionName": "1.0.20261218B",
+  "versionCode": 80,
+  "versionName": "1.0.20261218C",
   "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.0/LionPlay-AndroidTV-FireTV.apk",
-  "notes": "Added Clean Channel Names to server add/edit flows and applied normalized channel names across Live TV cards, locked-channel prompts and TV Guide search. Improved XMLTV EPG matching and refresh stability."
+  "notes": "Removed Telegram and Discord support links; email support remains at lionplayiptvapp@gmail.com. Fixed XMLTV EPG key matching for tvg-id variants and reduced Fire TV EPG refresh memory pressure."
 }
