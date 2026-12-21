@@ -1,6 +1,6 @@
 {
-  "versionCode": 82,
-  "versionName": "1.0.20261220E",
-  "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.0/LionPlay-AndroidTV-FireTV-v1.0.20261220E.apk",
-  "notes": "Android Home layout renderers separated for Modern and Classic, Grid option removed, and Classic D-pad row navigation calibrated."
+  "versionCode": 83,
+  "versionName": "1.0.20261221F",
+  "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.0/LionPlay-AndroidTV-FireTV-v1.0.20261221F.apk",
+  "notes": "Removed the stale Grid layout option and fixed the Modern/Classic layout selector crash on Android TV."
 }
