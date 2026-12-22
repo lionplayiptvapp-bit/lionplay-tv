@@ -1,6 +1,1 @@
-{
-  "versionCode": 84,
-  "versionName": "1.0.20261221G",
-  "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.0/LionPlay-AndroidTV-FireTV-v1.0.20261221G.apk",
-  "notes": "Improved Xtream EPG lookup: try stream ID, tvg-id, and simple data table fallback."
-}
+{"versionCode":85,"versionName":"1.0.20261222G","apk":"https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.0/LionPlay-AndroidTV-FireTV-v1.0.20261222G.apk","notes":"Premium EPG and VOD layout updates, D-pad navigation fixes, and stable download distribution."}
