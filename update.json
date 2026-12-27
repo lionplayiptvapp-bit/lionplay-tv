@@ -1,7 +1,7 @@
 {
-  "versionCode": 100,
-  "versionName": "1.0.20261226V",
-  "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.20261226V/LionPlay-AndroidTV-FireTV-v1.0.20261226V.apk",
-  "sha256": "a6cca190bb9f2311f37e8f3ddfc88a311a2396eb34ee7187dfdc12040d538e39",
-  "notes": "Phone Remote ve handover güncellemesi: tek kullanımlık handover ticket, QR session token, player state aktarımı, audio/subtitle tercihleri, reconnect ve browse/detail remote API. Üst menü sabit sekmeleri korunmuştur."
+  "versionCode": 101,
+  "versionName": "1.0.20261227W",
+  "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.20261227W/LionPlay-AndroidTV-FireTV-v1.0.20261227W.apk",
+  "sha256": "01df0d5c3b8ede19a46773deb2727e7b523b0801fa8f5eae1b591dc2b0e7de44",
+  "notes": "tvOS poster akışı Android'e eşitlendi. Provider poster URL'leri normalize edildi; snapshot sürümü yenilendi; Clear Cache & Full Refresh artık disk ve RAM snapshot'ını temizleyip credentials'ı koruyarak tam güncelleme yapıyor."
 }
