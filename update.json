@@ -1,7 +1,1 @@
-{
-  "versionCode": 102,
-  "versionName": "1.0.20261227X",
-  "apk": "https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.20261227X/LionPlay-AndroidTV-FireTV-v1.0.20261227X.apk",
-  "sha256": "8ff0c71d7a29ffb45e9f8492666bd327f18ee139a8117105d7fe0f8b20c780b8",
-  "notes": "Android TV/Fire TV oynatıcı arayüzü iyileştirildi: HUD teknik bilgileri birleştirildi, progress ve kontrol pill’leri güvenli/orantılı kolonlara alındı, poster ve saat kartları çakışmayacak şekilde düzenlendi. Remote polling azaltıldı."
-}
+{"versionCode":103,"versionName":"1.0.20261229Y","apk":"https://github.com/lionplayiptvapp-bit/lionplay-tv/releases/download/v1.0.20261229Y/LionPlay-AndroidTV-FireTV-v1.0.20261229Y.apk","sha256":"83b8a0e9e7c99b5264a48998fd0be3491aa6528160d3dee1538cf5acc6c4208f","notes":"Android TV/Fire TV oynatıcı arayüzü güncellendi: HUD kontrol rayına hizalandı, canlı ve dizi/film poster-bilgi-saat pill’leri alt referansta eşitlendi, kontrol ikonları ölçeklendirildi ve kompakt premium overflow menüsü eklendi."}
